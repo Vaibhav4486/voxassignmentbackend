@@ -1,0 +1,23 @@
+<CodeBlock language="gitignore" editable>
+# Spring Boot secrets
+**/application.properties
+**/application-*.properties
+
+Environment variables
+*/.env
+/.env.
+!/.env.example
+Java build files
+**/target/
+**/*.class
+Node / React
+**/node_modules/
+**/dist/
+IDE files
+.idea/
+.vscode/
+*.iml
+OS files
+.DS_Store
+Thumbs.db
+</CodeBlock>
